@@ -20,33 +20,33 @@ Es un sitio estático (HTML/CSS/JS, sin build). Tres formas:
   python3 -m http.server 8099
   # luego abrí http://127.0.0.1:8099
   ```
-- **Publicarlo**: es un sitio estático, va en cualquier hosting. Instrucciones para Vercel abajo.
+- **En vivo**: ya está publicado (ver abajo).
 
 ---
 
-## Publicar en Vercel
+## Publicado en GitHub Pages
 
-El sitio ya está listo para deploy (incluye `vercel.json` y `.vercelignore`). Desde una terminal:
+**Online:** https://agustincf.github.io/amas-gallery/
+**Repo:** https://github.com/agustincf/amas-gallery (rama `main`, Pages desde la raíz)
+
+Es gratis y se sirve solo. Para **actualizar** el sitio tras cualquier cambio local:
 
 ```bash
 cd "AMAS gallery — sitio web"
-npx vercel login     # una sola vez: elegí GitHub / Google / email y confirmá en el navegador
-npx vercel --prod    # publica a producción
+git add -A
+git commit -m "descripción del cambio"
+git push
 ```
 
-En el primer `npx vercel --prod` te hace 4 preguntas rápidas (podés aceptar el valor por
-defecto en todas, salvo el nombre — sugerido `amas-gallery`):
+En ~1 minuto GitHub reconstruye y publica. (Si preferís sin terminal: GitHub Desktop hace lo
+mismo con botones.)
 
-- *Set up and deploy?* → **yes**
-- *Which scope?* → tu cuenta
-- *Link to existing project?* → **no**
-- *Project name?* → `amas-gallery`
+**Dominio propio** (opcional): si querés usar `amasgallery.com.uy`, en el repo → *Settings →
+Pages → Custom domain*, y actualizá las 4 URLs absolutas del `<head>` de `index.html`
+(`canonical`, `og:url`, `og:image`, `twitter:image`) al nuevo dominio.
 
-Al terminar te da la URL (algo como `https://amas-gallery.vercel.app`). Para volver a publicar
-tras cualquier cambio, repetí `npx vercel --prod`.
-
-**Alternativa sin terminal:** entrá a [vercel.com/new](https://vercel.com/new), arrastrá la
-carpeta `AMAS gallery — sitio web` completa y seguí los pasos.
+**Alternativa Vercel:** también quedó listo para Vercel (`vercel.json` + `.vercelignore`).
+`npx vercel --prod` desde la carpeta, o arrastrá la carpeta en [vercel.com/new](https://vercel.com/new).
 
 ---
 
