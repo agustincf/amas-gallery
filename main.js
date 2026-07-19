@@ -19,7 +19,6 @@
   const nav = document.querySelector(".nav");
   const toggle = document.querySelector(".nav__toggle");
   const menu = document.getElementById("nav-menu");
-  const backdrop = document.querySelector(".nav__backdrop");
   // zonas que quedan inertes (sin foco ni clics) mientras el menú está abierto
   const zonasFondo = [document.querySelector("main"), document.querySelector(".pie")];
 
@@ -36,7 +35,6 @@
     document.body.classList.toggle("menu-abierto", abrir);
     toggle.setAttribute("aria-expanded", String(abrir));
     toggle.setAttribute("aria-label", abrir ? "Cerrar menú" : "Abrir menú");
-    if (backdrop) backdrop.hidden = !abrir;
     zonasFondo.forEach((zona) => { if (zona) zona.inert = abrir; });
     // al abrir, llevamos el foco al menú; al cerrar, vuelve al botón
     if (abrir) {
@@ -49,10 +47,9 @@
     abrirMenu(!menu.classList.contains("is-open"));
   });
 
-  if (backdrop) backdrop.addEventListener("click", () => abrirMenu(false));
-
   menu.addEventListener("click", (e) => {
-    if (e.target.tagName === "A") abrirMenu(false);
+    // un enlace navega y cierra; tocar el vacío del overlay también cierra
+    if (e.target.tagName === "A" || e.target === menu) abrirMenu(false);
   });
 
   document.addEventListener("keydown", (e) => {
@@ -88,11 +85,17 @@
   if ("IntersectionObserver" in window) {
     const espia = new IntersectionObserver(
       (entradas) => {
-        entradas.forEach((entrada) => {
-          if (!entrada.isIntersecting) return;
-          // el hero (#portada) no tiene enlace: apaga el resaltado
-          marcarSala(porId.get(entrada.target.id));
+        const visibles = entradas.filter((e) => e.isIntersecting);
+        if (!visibles.length) return;   // ninguna en la franja: se mantiene la previa
+        // desempatar por cercanía al centro del viewport, no por orden del lote
+        const centro = window.innerHeight / 2;
+        visibles.sort((a, b) => {
+          const ca = Math.abs(a.boundingClientRect.top + a.boundingClientRect.height / 2 - centro);
+          const cb = Math.abs(b.boundingClientRect.top + b.boundingClientRect.height / 2 - centro);
+          return ca - cb;
         });
+        // el hero (#portada) no tiene enlace: apaga el resaltado
+        marcarSala(porId.get(visibles[0].target.id));
       },
       // activa cuando la sección cruza la franja media de la pantalla
       { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
@@ -143,9 +146,10 @@
   const form = document.querySelector(".formulario");
   const aviso = document.querySelector(".formulario__aviso");
 
+  // la región vive siempre en el árbol (se oculta vacía por CSS :empty),
+  // así el lector de pantalla anuncia el cambio de texto de forma fiable
   const mostrarAviso = (texto) => {
     aviso.textContent = texto;
-    aviso.hidden = false;
   };
 
   form.addEventListener("submit", (e) => {
@@ -168,13 +172,17 @@
       );
       window.location.href =
         `mailto:${CONTACTO.correo}?subject=${asunto}&body=${cuerpo}`;
-      mostrarAviso("Gracias, " + nombre + ". Abrimos tu correo para enviar el mensaje.");
+      // NO reseteamos: si no hay cliente de correo, el usuario conserva su texto.
+      mostrarAviso(
+        "Gracias, " + nombre + ". Si no se abrió tu cliente de correo, " +
+        "escribinos directamente a " + CONTACTO.correo + "."
+      );
     } else {
       mostrarAviso(
         "¡Gracias, " + nombre + "! El formulario todavía no está conectado. " +
         "Escribinos directamente al correo del proyecto (por confirmar) y te respondemos."
       );
+      form.reset();
     }
-    form.reset();
   });
 })();

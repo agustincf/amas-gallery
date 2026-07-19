@@ -28,9 +28,9 @@
   <meta name="twitter:title" content="AMAS gallery — espacio integral de arte contemporáneo" />
   <meta name="twitter:description" content="Exhibición, formación y comunidad en Punta del Este." />
   <meta name="twitter:image" content="https://agustincf.github.io/amas-gallery/assets/og-cover.png" />
+  <meta name="twitter:image:alt" content="Bandas verticales de color cálido sobre fondo noche con el wordmark AMAS gallery." />
 
-  <!-- Favicon: isotipo tótem generado en SVG -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 76'%3E%3Crect width='60' height='76' fill='%2317130F'/%3E%3Cg fill='%23DCAA2E'%3E%3Ccircle cx='30' cy='14' r='9'/%3E%3Cpath d='M16 30h28l-6 16H22z'/%3E%3Crect x='27' y='46' width='6' height='13'/%3E%3Crect x='17' y='59' width='26' height='6'/%3E%3C/g%3E%3C/svg%3E" />
+  <!-- Favicon: isotipo tótem (SVG con esquinas redondeadas, cacheado) -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
   <!-- Tipografía: Montserrat (constructiva) + Lato (lectura) -->
@@ -45,6 +45,11 @@
     "@context": "https://schema.org",
     "@type": "ArtGallery",
     "name": "AMAS gallery",
+    "url": "https://agustincf.github.io/amas-gallery/",
+    "image": "https://agustincf.github.io/amas-gallery/assets/og-cover.png",
+    "logo": "https://agustincf.github.io/amas-gallery/assets/favicon.svg",
+    "email": "contacto@amasgallery.com.uy",
+    "sameAs": ["https://instagram.com/amasgallery"],
     "alternateName": "AMAS gallery, espacio integral de arte contemporáneo",
     "description": "Espacio integral de arte contemporáneo en Punta del Este, Uruguay. Exhibición, formación y comunidad con perspectiva de género interseccional.",
     "address": {
@@ -52,6 +57,7 @@
       "addressLocality": "Punta del Este",
       "addressCountry": "UY"
     },
+    "areaServed": "Punta del Este, Uruguay",
     "knowsLanguage": "es"
   }
   </script>
@@ -96,8 +102,6 @@
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
       </button>
-
-      <div class="nav__backdrop" hidden></div>
 
       <nav class="nav__menu" id="nav-menu" aria-label="Navegación principal">
         <a href="#manifiesto">Manifiesto</a>
@@ -171,9 +175,9 @@
     <section class="manifiesto" id="manifiesto" aria-labelledby="manifiesto-title">
       <div class="container">
         <p class="kicker kicker--ambar" data-reveal>Manifiesto</p>
-        <p class="manifiesto__frase" id="manifiesto-title" data-reveal>
+        <h2 class="manifiesto__frase" id="manifiesto-title" data-reveal>
           Entrá: la sala está en penumbra para que <em>el color te encuentre</em>.
-        </p>
+        </h2>
       </div>
     </section>
 
@@ -455,14 +459,14 @@
             <span class="persona__retrato" style="--c:var(--terracota)" aria-hidden="true">AC</span>
             <p class="persona__nombre">Agustín Canosa</p>          </li>
           <li class="persona" data-reveal>
-            <span class="persona__retrato" style="--c:var(--violeta)" aria-hidden="true">MW</span>
-            <p class="persona__nombre">Micaela Wild</p>          </li>
+            <span class="persona__retrato" style="--c:var(--violeta)" aria-hidden="true">M</span>
+            <p class="persona__nombre">Micaela</p>          </li>
           <li class="persona" data-reveal>
-            <span class="persona__retrato" style="--c:var(--indigo)" aria-hidden="true">VR</span>
-            <p class="persona__nombre">Verónica Ridelis</p>          </li>
+            <span class="persona__retrato" style="--c:var(--indigo)" aria-hidden="true">V</span>
+            <p class="persona__nombre">Verónica</p>          </li>
           <li class="persona" data-reveal>
-            <span class="persona__retrato" style="--c:var(--oliva)" aria-hidden="true">SB</span>
-            <p class="persona__nombre">Sofía Barbat</p>          </li>
+            <span class="persona__retrato" style="--c:var(--oliva)" aria-hidden="true">S</span>
+            <p class="persona__nombre">Sofía</p>          </li>
         </ul>
       </div>
     </section>
@@ -517,7 +521,7 @@
           </div>
 
           <button class="btn btn--primario btn--bloque" type="submit">Enviar mensaje</button>
-          <p class="formulario__aviso" role="status" aria-live="polite" hidden></p>
+          <p class="formulario__aviso" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
