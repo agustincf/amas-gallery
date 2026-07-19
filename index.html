@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>AMAS gallery — espacio integral de arte contemporáneo · Punta del Este</title>
+  <meta name="description" content="AMAS gallery, espacio integral de arte contemporáneo en Punta del Este, Uruguay. Exhibición, formación y comunidad, con perspectiva de género interseccional. Entrá: la sala está en penumbra para que el color te encuentre." />
+  <meta name="theme-color" content="#17130F" />
+  <meta name="author" content="AMAS gallery" />
+  <link rel="canonical" href="https://agustincf.github.io/amas-gallery/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_UY" />
+  <meta property="og:site_name" content="AMAS gallery" />
+  <meta property="og:url" content="https://agustincf.github.io/amas-gallery/" />
+  <meta property="og:title" content="AMAS gallery — espacio integral de arte contemporáneo" />
+  <meta property="og:description" content="Exhibición, formación y comunidad en Punta del Este. Entrá: la sala está en penumbra para que el color te encuentre." />
+  <meta property="og:image" content="https://agustincf.github.io/amas-gallery/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bandas verticales de color cálido sobre fondo noche con el wordmark AMAS gallery." />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AMAS gallery — espacio integral de arte contemporáneo" />
+  <meta name="twitter:description" content="Exhibición, formación y comunidad en Punta del Este." />
+  <meta name="twitter:image" content="https://agustincf.github.io/amas-gallery/assets/og-cover.png" />
+
+  <!-- Favicon: isotipo tótem generado en SVG -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 76'%3E%3Crect width='60' height='76' fill='%2317130F'/%3E%3Cg fill='%23DCAA2E'%3E%3Ccircle cx='30' cy='14' r='9'/%3E%3Cpath d='M16 30h28l-6 16H22z'/%3E%3Crect x='27' y='46' width='6' height='13'/%3E%3Crect x='17' y='59' width='26' height='6'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Tipografía: Montserrat (constructiva) + Lato (lectura) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Montserrat:wght@300;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ArtGallery",
+    "name": "AMAS gallery",
+    "alternateName": "AMAS gallery, espacio integral de arte contemporáneo",
+    "description": "Espacio integral de arte contemporáneo en Punta del Este, Uruguay. Exhibición, formación y comunidad con perspectiva de género interseccional.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Punta del Este",
+      "addressCountry": "UY"
+    },
+    "knowsLanguage": "es"
+  }
+  </script>
+</head>
+<body>
+
+  <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ SPRITE SVG (isotipo + íconos) ============ -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ico-totem" viewBox="0 0 60 76" fill="currentColor">
+      <circle cx="30" cy="14" r="9" />
+      <path d="M16 30h28l-6 16H22z" />
+      <rect x="27" y="46" width="6" height="13" />
+      <rect x="17" y="59" width="26" height="6" />
+    </symbol>
+    <symbol id="ico-exhibicion" viewBox="0 0 48 48">
+      <rect x="7" y="7" width="34" height="34" rx="3" fill="none" stroke="currentColor" stroke-width="5" />
+      <circle cx="24" cy="24" r="8" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-formacion" viewBox="0 0 48 48">
+      <path d="M9 27a15 15 0 0 1 30 0z" fill="currentColor" />
+      <rect x="12" y="33" width="24" height="5" rx="2.5" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-comunidad" viewBox="0 0 48 48">
+      <circle cx="18" cy="24" r="10" fill="currentColor" />
+      <circle cx="30" cy="24" r="10" fill="currentColor" />
+    </symbol>
+  </svg>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#portada" aria-label="AMAS gallery, ir al inicio">
+        <span class="wordmark wordmark--sm">
+          <span class="wordmark__amas">AMAS</span><span class="wordmark__gallery">gallery</span>
+        </span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <div class="nav__backdrop" hidden></div>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Navegación principal">
+        <a href="#manifiesto">Manifiesto</a>
+        <a href="#concepto">Concepto</a>
+        <a href="#ejes">Ejes</a>
+        <a href="#programa">Programa</a>
+        <a href="#espacio">El espacio</a>
+        <a href="#equipo">Equipo</a>
+        <a class="nav__cta" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ============ 1. HERO — la obra encendida ============
+         Como la portada del dossier: las bandas son un cuadro
+         iluminado; el texto vive debajo, sobre noche pura.     -->
+    <section class="hero" id="portada" aria-labelledby="hero-title">
+      <div class="hero__content container">
+        <div class="hero__obra bandas" aria-hidden="true" data-reveal="bandas">
+          <i class="banda" style="--w:1.2;--c:var(--ladrillo)"></i>
+          <i class="banda" style="--w:1.5;--c:var(--ambar)"></i>
+          <i class="banda" style="--w:1.1;--c:var(--terracota)"></i>
+          <i class="banda" style="--w:0.6;--c:var(--violeta)"></i>
+          <i class="banda" style="--w:1.8;--c:var(--ambar)"></i>
+          <i class="banda" style="--w:1.3;--c:var(--terracota)"></i>
+          <i class="banda" style="--w:1.6;--c:var(--ambar)"></i>
+          <i class="banda" style="--w:0.6;--c:var(--violeta)"></i>
+          <i class="banda" style="--w:1.2;--c:var(--terracota)"></i>
+          <i class="banda" style="--w:1.4;--c:var(--ambar)"></i>
+          <i class="banda" style="--w:1.1;--c:var(--ladrillo)"></i>
+        </div>
+
+        <p class="kicker kicker--ambar" data-reveal>espacio integral de arte contemporáneo</p>
+
+        <h1 class="hero__wordmark" id="hero-title" data-reveal aria-label="AMAS gallery">
+          <span class="wordmark wordmark--xl">
+            <span class="wordmark__amas">AMAS</span><span class="wordmark__gallery">gallery</span>
+          </span>
+        </h1>
+
+        <p class="hero__tagline" data-reveal>
+          Entrá: la sala está en penumbra <br class="solo-desktop" />para que <em>el color te encuentre</em>.
+        </p>
+
+        <p class="hero__lugar" data-reveal>Punta del Este · Uruguay</p>
+
+        <div class="hero__acciones" data-reveal>
+          <a class="btn btn--primario" href="#concepto">Conocé la sala</a>
+          <a class="btn btn--fantasma" href="#contacto">Visitanos</a>
+        </div>
+
+        <ul class="firma-paleta" aria-hidden="true" data-reveal>
+          <li style="--c:var(--ladrillo)"></li>
+          <li style="--c:var(--terracota)"></li>
+          <li style="--c:var(--ambar)"></li>
+          <li style="--c:var(--oliva)"></li>
+          <li style="--c:var(--violeta)"></li>
+          <li style="--c:var(--indigo)"></li>
+        </ul>
+      </div>
+
+      <a class="hero__scroll" href="#manifiesto" aria-label="Bajar al manifiesto">
+        <span>bajá a la sala</span>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v14m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ 2. MANIFIESTO ============ -->
+    <section class="manifiesto" id="manifiesto" aria-labelledby="manifiesto-title">
+      <div class="container">
+        <p class="kicker kicker--ambar" data-reveal>Manifiesto</p>
+        <p class="manifiesto__frase" id="manifiesto-title" data-reveal>
+          Entrá: la sala está en penumbra para que <em>el color te encuentre</em>.
+        </p>
+      </div>
+    </section>
+
+    <div class="separador" role="presentation">
+      <div class="bandas bandas--fina" aria-hidden="true" data-reveal="bandas">
+        <i class="banda" style="--w:1;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:1.4;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:0.7;--c:var(--violeta)"></i>
+        <i class="banda" style="--w:1.6;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:1;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:0.8;--c:var(--ladrillo)"></i>
+        <i class="banda" style="--w:1.3;--c:var(--ambar)"></i>
+      </div>
+    </div>
+
+    <!-- ============ 3. CONCEPTO — sala crema (lectura) ============ -->
+    <section class="seccion seccion--crema concepto" id="concepto" aria-labelledby="concepto-title">
+      <div class="container concepto__grid">
+        <div class="concepto__texto">
+          <p class="kicker kicker--violeta" data-reveal>Qué es AMAS</p>
+          <h2 class="titulo" id="concepto-title" data-reveal>
+            Un espacio donde el arte<br class="solo-desktop" /> se muestra, se aprende y se conversa.
+          </h2>
+          <p class="lead" data-reveal>
+            Conectamos artistas, públicos e instituciones mediante exposiciones, formación y
+            mediación cultural. Generamos un espacio sostenible de circulación del arte
+            contemporáneo, con perspectiva de género interseccional.
+          </p>
+          <p class="parrafo" data-reveal>
+            AMAS es <strong>amás</strong> —amar, en voseo— y también refugio: se ama lo que se
+            cuida.
+          </p>
+        </div>
+
+        <ul class="indicadores" aria-label="Metas ilustrativas del proyecto">
+          <li class="indicador" data-reveal>
+            <span class="indicador__linea" style="--c:var(--terracota)"></span>
+            <span class="indicador__num">12</span>
+            <span class="indicador__desc">muestras al año <em>· meta ilustrativa</em></span>
+          </li>
+          <li class="indicador" data-reveal>
+            <span class="indicador__linea" style="--c:var(--violeta)"></span>
+            <span class="indicador__num">60%</span>
+            <span class="indicador__desc">artistas mujeres y disidencias <em>· meta ilustrativa</em></span>
+          </li>
+          <li class="indicador" data-reveal>
+            <span class="indicador__linea" style="--c:var(--ambar)"></span>
+            <span class="indicador__num">3</span>
+            <span class="indicador__desc">fuentes de ingreso del modelo dual</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="separador" role="presentation">
+      <div class="bandas bandas--fina" aria-hidden="true" data-reveal="bandas">
+        <i class="banda" style="--w:1.2;--c:var(--indigo)"></i>
+        <i class="banda" style="--w:0.8;--c:var(--violeta)"></i>
+        <i class="banda" style="--w:1.5;--c:var(--indigo)"></i>
+        <i class="banda" style="--w:1;--c:var(--azul-noche)"></i>
+        <i class="banda" style="--w:0.7;--c:var(--violeta)"></i>
+        <i class="banda" style="--w:1.4;--c:var(--indigo)"></i>
+        <i class="banda" style="--w:0.9;--c:var(--periwinkle)"></i>
+      </div>
+    </div>
+
+    <!-- ============ 4. PROPUESTA DE VALOR — LOS TRES EJES ============ -->
+    <section class="seccion seccion--crema ejes" id="ejes" aria-labelledby="ejes-title">
+      <div class="container">
+        <p class="kicker kicker--indigo" data-reveal>Los tres ejes</p>
+        <h2 class="titulo" id="ejes-title" data-reveal>Exhibición, formación y comunidad</h2>
+        <p class="lead lead--centrado" data-reveal>
+          Tres ejes que se sostienen entre sí: la obra, el aprendizaje y el encuentro.
+        </p>
+
+        <ul class="ejes__grid">
+          <li class="eje" data-reveal style="--acento:var(--terracota)">
+            <span class="eje__ico"><svg aria-hidden="true" focusable="false"><use href="#ico-exhibicion" /></svg></span>
+            <h3 class="eje__titulo">Exhibición</h3>
+            <p class="eje__texto">
+              Convocatoria, curaduría y montaje de muestras de artistas emergentes y
+              consolidados, con énfasis en mujeres y disidencias.
+            </p>
+          </li>
+          <li class="eje" data-reveal style="--acento:var(--oliva)">
+            <span class="eje__ico"><svg aria-hidden="true" focusable="false"><use href="#ico-formacion" /></svg></span>
+            <h3 class="eje__titulo">Formación</h3>
+            <p class="eje__texto">
+              Talleres y cursos que forman públicos y acompañan la producción de obra.
+            </p>
+          </li>
+          <li class="eje" data-reveal style="--acento:var(--violeta)">
+            <span class="eje__ico"><svg aria-hidden="true" focusable="false"><use href="#ico-comunidad" /></svg></span>
+            <h3 class="eje__titulo">Comunidad</h3>
+            <p class="eje__texto">
+              El espacio se abre a eventos, charlas y mediación: el arte se conversa.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="separador" role="presentation">
+      <div class="bandas bandas--fina" aria-hidden="true" data-reveal="bandas">
+        <i class="banda" style="--w:1.3;--c:var(--oliva)"></i>
+        <i class="banda" style="--w:0.9;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:1.5;--c:var(--oliva)"></i>
+        <i class="banda" style="--w:1;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:0.8;--c:var(--oliva)"></i>
+        <i class="banda" style="--w:1.4;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:1;--c:var(--oliva)"></i>
+      </div>
+    </div>
+
+    <!-- ============ 5. PROGRAMA ============ -->
+    <section class="seccion programa" id="programa" aria-labelledby="programa-title">
+      <div class="container">
+        <p class="kicker kicker--oliva" data-reveal>La obra enciende</p>
+        <h2 class="titulo" id="programa-title" data-reveal>Sala de obra</h2>
+        <p class="lead lead--centrado" data-reveal>
+          La primera muestra está en montaje, con cuidado y sin apuro. Los nombres y las obras
+          se confirman pronto: queremos nombrarlos cuando estén, no antes.
+        </p>
+
+        <ul class="programa__grid">
+          <!-- Obra 1 -->
+          <li class="obra" data-reveal>
+            <div class="obra__lienzo">
+              <svg viewBox="0 0 300 340" role="img" aria-label="Composición original en bandas terracota y ámbar con un disco negro y centro ámbar. Marcador de posición: obra por confirmar.">
+                <rect width="300" height="340" fill="#1B1610"/>
+                <rect x="24"  y="24" width="46" height="292" fill="#C16628"/>
+                <rect x="74"  y="24" width="40" height="292" fill="#DCAA2E"/>
+                <rect x="118" y="24" width="54" height="292" fill="#AA2E27"/>
+                <rect x="176" y="24" width="42" height="292" fill="#C16628"/>
+                <rect x="222" y="24" width="54" height="292" fill="#DCAA2E"/>
+                <circle cx="150" cy="170" r="62" fill="#14100C"/>
+                <circle cx="150" cy="170" r="30" fill="#DCAA2E"/>
+              </svg>
+            </div>
+            <p class="obra__artista">Artista por confirmar</p>
+            <p class="obra__titulo"><em>Composición en terracota — obra por confirmar</em></p>
+            <p class="obra__meta">Técnica mixta · 2026</p>
+          </li>
+
+          <!-- Obra 2 -->
+          <li class="obra" data-reveal>
+            <div class="obra__lienzo">
+              <svg viewBox="0 0 300 340" role="img" aria-label="Composición original en bandas violeta e índigo con un rombo negro y centro crema. Marcador de posición: obra por confirmar.">
+                <rect width="300" height="340" fill="#1B1610"/>
+                <rect x="24"  y="24" width="50" height="292" fill="#5A4778"/>
+                <rect x="78"  y="24" width="44" height="292" fill="#464893"/>
+                <rect x="126" y="24" width="48" height="292" fill="#1D3A6A"/>
+                <rect x="178" y="24" width="44" height="292" fill="#464893"/>
+                <rect x="226" y="24" width="50" height="292" fill="#5A4778"/>
+                <path d="M150 96 L214 170 L150 244 L86 170 Z" fill="#14100C"/>
+                <path d="M150 132 L184 170 L150 208 L116 170 Z" fill="#F2F1EB"/>
+              </svg>
+            </div>
+            <p class="obra__artista">Artista por confirmar</p>
+            <p class="obra__titulo"><em>Serie violeta — obra por confirmar</em></p>
+            <p class="obra__meta">Acrílico · 2026</p>
+          </li>
+
+          <!-- Obra 3 -->
+          <li class="obra" data-reveal>
+            <div class="obra__lienzo">
+              <svg viewBox="0 0 300 340" role="img" aria-label="Composición original en bandas ámbar y terracota con un disco negro pequeño. Marcador de posición: obra por confirmar.">
+                <rect width="300" height="340" fill="#1B1610"/>
+                <rect x="24"  y="24" width="44" height="292" fill="#DCAA2E"/>
+                <rect x="72"  y="24" width="52" height="292" fill="#C16628"/>
+                <rect x="128" y="24" width="44" height="292" fill="#AA2E27"/>
+                <rect x="176" y="24" width="52" height="292" fill="#C16628"/>
+                <rect x="232" y="24" width="44" height="292" fill="#DCAA2E"/>
+                <circle cx="150" cy="150" r="40" fill="#14100C"/>
+              </svg>
+            </div>
+            <p class="obra__artista">Artista por confirmar</p>
+            <p class="obra__titulo"><em>Noche y bandas — obra por confirmar</em></p>
+            <p class="obra__meta">Óleo · 2026</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="separador" role="presentation">
+      <div class="bandas bandas--fina" aria-hidden="true" data-reveal="bandas">
+        <i class="banda" style="--w:1.1;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:1.4;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:0.7;--c:var(--ladrillo)"></i>
+        <i class="banda" style="--w:1.6;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:1;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:0.8;--c:var(--violeta)"></i>
+        <i class="banda" style="--w:1.3;--c:var(--terracota)"></i>
+      </div>
+    </div>
+
+    <!-- ============ 6. EL ESPACIO ============ -->
+    <section class="seccion espacio" id="espacio" aria-labelledby="espacio-title">
+      <div class="container espacio__grid">
+        <div class="espacio__texto">
+          <p class="kicker kicker--terracota" data-reveal>El espacio</p>
+          <h2 class="titulo" id="espacio-title" data-reveal>Una sala en penumbra<br class="solo-desktop" /> en Punta del Este.</h2>
+          <p class="lead" data-reveal>
+            Buscamos abrir la primera sala en Punta del Este: una casa donde la obra se
+            enciende y vos te quedás. Un lugar que se cuida todos los días.
+          </p>
+          <p class="parrafo" data-reveal>
+            El fondo es noche y el color aparece en bandas, como cuadros encendidos en una
+            sala oscura. Un espacio integral que combina exhibición, formación y encuentro,
+            sostenido por un modelo dual —fundación y sociedad comercial— con perspectiva de
+            género interseccional.
+          </p>
+          <dl class="ficha" data-reveal>
+            <div class="ficha__fila">
+              <dt>Ubicación</dt><dd>Punta del Este <span class="etiqueta-pc">tentativa</span></dd>
+            </div>
+            <div class="ficha__fila">
+              <dt>Estructura</dt><dd>Modelo dual: Fundación + Sociedad Comercial</dd>
+            </div>
+            <div class="ficha__fila">
+              <dt>Apertura</dt><dd>2026 <span class="etiqueta-pc">por confirmar</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="espacio__obra" data-reveal>
+          <div class="espacio__lienzo">
+            <svg viewBox="0 0 480 560" role="img" aria-label="Composición abstracta original: bandas verticales de color sobre fondo noche con una figura totémica negra monumental, centrada y simétrica, con un disco ámbar en la cabeza. Marcador de posición: obra por confirmar.">
+              <rect width="480" height="560" fill="#1B1610"/>
+              <rect x="36"  y="28" width="52" height="504" fill="#C16628"/>
+              <rect x="92"  y="28" width="44" height="504" fill="#DCAA2E"/>
+              <rect x="140" y="28" width="34" height="504" fill="#5A4778"/>
+              <rect x="178" y="28" width="60" height="504" fill="#C16628"/>
+              <rect x="242" y="28" width="52" height="504" fill="#DCAA2E"/>
+              <rect x="298" y="28" width="60" height="504" fill="#C16628"/>
+              <rect x="362" y="28" width="34" height="504" fill="#5A4778"/>
+              <rect x="400" y="28" width="44" height="504" fill="#DCAA2E"/>
+              <!-- tótem monumental (isotipo escalado): disco, cuerpo, vástago, base -->
+              <g fill="#14100C">
+                <circle cx="240" cy="118" r="72"/>
+                <path d="M128 226 L352 226 L306 356 L174 356 Z"/>
+                <rect x="216" y="356" width="48" height="100"/>
+                <rect x="140" y="462" width="200" height="44"/>
+              </g>
+              <circle cx="240" cy="118" r="26" fill="#DCAA2E"/>
+            </svg>
+          </div>
+          <figcaption class="espacio__epigrafe">
+            Composición original en la paleta AMAS <span class="etiqueta-pc">obra por confirmar</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="separador" role="presentation">
+      <div class="bandas bandas--fina" aria-hidden="true" data-reveal="bandas">
+        <i class="banda" style="--w:1.3;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:0.9;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:1.5;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:1;--c:var(--ladrillo)"></i>
+        <i class="banda" style="--w:0.8;--c:var(--ambar)"></i>
+        <i class="banda" style="--w:1.4;--c:var(--terracota)"></i>
+        <i class="banda" style="--w:1;--c:var(--ambar)"></i>
+      </div>
+    </div>
+
+    <!-- ============ 7. EQUIPO ============ -->
+    <section class="seccion seccion--crema equipo" id="equipo" aria-labelledby="equipo-title">
+      <div class="container">
+        <p class="kicker kicker--ambar" data-reveal>Quiénes cuidan la sala</p>
+        <h2 class="titulo" id="equipo-title" data-reveal>Equipo gestor</h2>
+        <p class="lead lead--centrado" data-reveal>
+          Somos cuatro gestoras y gestores culturales del Diplomado en Gestión Cultural 2026.
+          Cuidamos esta sala como se cuida una casa: con las manos, con tiempo y de a poco.
+        </p>
+
+        <ul class="equipo__grid">
+          <li class="persona" data-reveal>
+            <span class="persona__retrato" style="--c:var(--terracota)" aria-hidden="true">AC</span>
+            <p class="persona__nombre">Agustín Canosa</p>          </li>
+          <li class="persona" data-reveal>
+            <span class="persona__retrato" style="--c:var(--violeta)" aria-hidden="true">MW</span>
+            <p class="persona__nombre">Micaela Wild</p>          </li>
+          <li class="persona" data-reveal>
+            <span class="persona__retrato" style="--c:var(--indigo)" aria-hidden="true">VR</span>
+            <p class="persona__nombre">Verónica Ridelis</p>          </li>
+          <li class="persona" data-reveal>
+            <span class="persona__retrato" style="--c:var(--oliva)" aria-hidden="true">SB</span>
+            <p class="persona__nombre">Sofía Barbat</p>          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 8. CONTACTO — sala ladrillo (la invitación) ============ -->
+    <section class="seccion seccion--ladrillo contacto" id="contacto" aria-labelledby="contacto-title">
+      <div class="container contacto__grid">
+        <div class="contacto__invitacion">
+          <p class="kicker kicker--ladrillo" data-reveal>La invitación</p>
+          <h2 class="titulo titulo--izq" id="contacto-title" data-reveal>
+            Sumate a encender <br class="solo-desktop" />la primera sala.
+          </h2>
+          <p class="lead" data-reveal>
+            Buscamos <em>alianzas fundacionales</em> para abrir la primera sala en Punta del
+            Este: gente que quiera hacer casa con nosotras y nosotros. Si querés
+            exponer, formarte, colaborar o simplemente conocernos, escribinos y te abrimos la puerta.
+          </p>
+          <p class="parrafo contacto__paso" data-reveal>
+            Próximo paso: una reunión de 45 minutos con el equipo gestor.
+          </p>
+
+          <ul class="contacto__canales" data-reveal>
+            <li>
+              <span class="contacto__canal-label">Correo</span>
+              <a class="contacto__canal-valor" data-correo>[correo por confirmar]</a>
+            </li>
+            <li>
+              <span class="contacto__canal-label">Instagram</span>
+              <a class="contacto__canal-valor" data-instagram>[@instagram por confirmar]</a>
+            </li>
+            <li>
+              <span class="contacto__canal-label">Dónde</span>
+              <span class="contacto__canal-valor">Punta del Este · Uruguay</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="formulario" data-reveal novalidate>
+          <p class="formulario__intro">Escribinos y te respondemos.</p>
+
+          <div class="campo">
+            <label for="f-nombre">Nombre</label>
+            <input type="text" id="f-nombre" name="nombre" autocomplete="name" required />
+          </div>
+          <div class="campo">
+            <label for="f-email">Correo</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" required />
+          </div>
+          <div class="campo">
+            <label for="f-mensaje">Mensaje</label>
+            <textarea id="f-mensaje" name="mensaje" rows="4" required></textarea>
+          </div>
+
+          <button class="btn btn--primario btn--bloque" type="submit">Enviar mensaje</button>
+          <p class="formulario__aviso" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="pie">
+    <div class="container pie__grid">
+      <div class="pie__marca">
+        <svg class="pie__totem" viewBox="0 0 60 76" aria-hidden="true"><use href="#ico-totem" /></svg>
+        <span class="wordmark wordmark--md" role="img" aria-label="AMAS gallery">
+          <span class="wordmark__amas">AMAS</span><span class="wordmark__gallery">gallery</span>
+        </span>
+        <p class="pie__tagline">espacio integral de arte contemporáneo</p>
+        <p class="pie__lugar">Punta del Este · Uruguay</p>
+        <ul class="firma-paleta firma-paleta--sm" aria-hidden="true">
+          <li style="--c:var(--ladrillo)"></li>
+          <li style="--c:var(--terracota)"></li>
+          <li style="--c:var(--ambar)"></li>
+          <li style="--c:var(--oliva)"></li>
+          <li style="--c:var(--violeta)"></li>
+          <li style="--c:var(--indigo)"></li>
+        </ul>
+      </div>
+
+      <nav class="pie__nav" aria-label="Navegación del pie">
+        <a href="#manifiesto">Manifiesto</a>
+        <a href="#concepto">Concepto</a>
+        <a href="#ejes">Ejes</a>
+        <a href="#programa">Programa</a>
+        <a href="#espacio">El espacio</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <div class="container pie__base">
+      <p>© 2026 AMAS gallery — espacio integral de arte contemporáneo</p>
+      <p>Diplomado en Gestión Cultural · 2026</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
