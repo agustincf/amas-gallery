@@ -45,7 +45,7 @@
   --ancho: 1160px;
   --gutter: clamp(1.25rem, 5vw, 3rem);
   --radio: 4px;
-  --seccion-y: clamp(4.5rem, 10vw, 8rem);
+  --seccion-y: clamp(3.75rem, 7vw, 5.75rem);
   --nav-h: 72px;
 
   /* transición de "encendido" */
@@ -517,7 +517,7 @@ html:not(.js) .banda { opacity: 1 !important; transform: none !important; }
 
 /* ===================== MANIFIESTO ===================== */
 .manifiesto {
-  padding-block: clamp(6rem, 16vw, 12rem);
+  padding-block: clamp(5rem, 12vw, 8.5rem);
   text-align: center;
 }
 .manifiesto__frase {
