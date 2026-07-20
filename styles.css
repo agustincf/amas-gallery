@@ -640,6 +640,33 @@ html:not(.js) .banda { opacity: 1 !important; transform: none !important; }
 }
 .valor__texto { color: var(--humo); font-size: 0.96rem; line-height: 1.45; }
 
+/* ===================== PERSPECTIVA DE GÉNERO ===================== */
+.genero .lead { max-width: 62ch; }
+.focos {
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: clamp(2.4rem, 5vw, 3.4rem);
+}
+.foco {
+  border-top: 2px solid rgba(242, 241, 235, 0.22);
+  padding-top: 0.9rem;
+}
+.foco__num {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--periwinkle);
+}
+.foco__titulo {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--crema);
+  margin-top: 0.3rem;
+}
+
 /* ===================== PROGRAMA ===================== */
 .programa { text-align: center; }
 .programa__grid {
@@ -904,6 +931,7 @@ a.contacto__canal-valor[href]:hover { text-decoration: underline; text-underline
   .solo-desktop { display: inline; }
   .mvv { grid-template-columns: repeat(2, 1fr); }
   .valores { grid-template-columns: repeat(3, 1fr); }
+  .focos { grid-template-columns: repeat(4, 1fr); }
   .ejes__grid { grid-template-columns: repeat(3, 1fr); }
   .programa__grid { grid-template-columns: repeat(3, 1fr); }
   .equipo__grid { grid-template-columns: repeat(4, 1fr); }
