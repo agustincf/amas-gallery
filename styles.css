@@ -599,6 +599,47 @@ html:not(.js) .banda { opacity: 1 !important; transform: none !important; }
 }
 .eje__texto { color: var(--crema-soft); font-size: 0.98rem; }
 
+/* ===================== PROPÓSITO (misión · visión · valores) ===================== */
+.mvv {
+  display: grid;
+  gap: clamp(1.6rem, 4vw, 2.6rem);
+  grid-template-columns: 1fr;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.mvv__rotulo {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ladrillo);
+  margin-bottom: 0.6rem;
+}
+.mvv__texto { color: var(--humo); font-size: 1.05rem; line-height: 1.55; max-width: 52ch; }
+
+.valores {
+  display: grid;
+  gap: clamp(1.4rem, 3vw, 2rem);
+  grid-template-columns: 1fr;
+  margin-top: clamp(2.4rem, 5vw, 3.4rem);
+}
+.valor { padding-top: 1rem; }
+.valor__linea {
+  display: block;
+  width: 52px; height: 6px;
+  background: var(--c);
+  border-radius: 3px;
+  margin-bottom: 0.9rem;
+}
+.valor__titulo {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1.12rem;
+  color: var(--noche);
+  margin-bottom: 0.35rem;
+}
+.valor__texto { color: var(--humo); font-size: 0.96rem; line-height: 1.45; }
+
 /* ===================== PROGRAMA ===================== */
 .programa { text-align: center; }
 .programa__grid {
@@ -861,6 +902,8 @@ a.contacto__canal-valor[href]:hover { text-decoration: underline; text-underline
 
 @media (min-width: 680px) {
   .solo-desktop { display: inline; }
+  .mvv { grid-template-columns: repeat(2, 1fr); }
+  .valores { grid-template-columns: repeat(3, 1fr); }
   .ejes__grid { grid-template-columns: repeat(3, 1fr); }
   .programa__grid { grid-template-columns: repeat(3, 1fr); }
   .equipo__grid { grid-template-columns: repeat(4, 1fr); }
