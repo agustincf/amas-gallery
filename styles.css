@@ -197,6 +197,7 @@ em { font-style: italic; }
 .seccion--crema .parrafo { color: var(--humo); }
 .seccion--crema .lead em,
 .seccion--crema .titulo em,
+.seccion--crema .parrafo em,
 .seccion--crema .parrafo strong { color: var(--ladrillo); }
 
 /* La sala ladrillo: la invitación (página roja del dossier). */
