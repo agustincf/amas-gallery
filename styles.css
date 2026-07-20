@@ -31,6 +31,8 @@
   --ladrillo-claro: #C0362E;
   --ambar-claro:    #E7BB4D;
 
+  --violeta-noche:  #2A2140;   /* fondo sala perspectiva de género (crema 13.3:1) */
+
   /* texto secundario legible sobre noche (crema atenuada, AA) */
   --crema-soft:   rgba(242, 241, 235, 0.74);
   --crema-mute:   rgba(242, 241, 235, 0.55);
@@ -207,6 +209,18 @@ em { font-style: italic; }
   color: var(--ambar);
   font-weight: 700;      /* bold + ≥18.7px ⇒ "texto grande" WCAG, 3:1 ✓ */
 }
+
+/* La sala violeta: la perspectiva de género (equidad · mujeres y disidencias). */
+.seccion--violeta { background: var(--violeta-noche); }
+.seccion--violeta .kicker  { color: var(--periwinkle); }
+.seccion--violeta .titulo  { color: var(--crema); }
+.seccion--violeta .lead,
+.seccion--violeta .parrafo { color: var(--crema-soft); }
+.seccion--violeta .lead em,
+.seccion--violeta .titulo em,
+.seccion--violeta .parrafo strong { color: var(--ambar); font-style: normal; }
+.seccion--violeta a:focus-visible,
+.seccion--violeta .btn:focus-visible { outline-color: var(--crema); }
 
 /* Sala crema — tarjetas de eje y retratos de equipo sobre fondo claro */
 .seccion--crema .eje {
